@@ -33,6 +33,7 @@ const Todo = () => {
         }
         if (data.some(item => item.task === task)) {
             alert("Task already exists!");
+            setTask("")
             return;
         }
 
