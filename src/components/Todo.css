@@ -18,7 +18,8 @@ body {
 }
 
 .todo-container {
-    background: rgba(255, 255, 255, 0.95);
+    background: rgba(45, 55, 72, 0.95);
+    color: white;
     backdrop-filter: blur(10px);
     border-radius: 24px;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
@@ -55,13 +56,13 @@ body {
 .header-title {
     font-size: 28px;
     font-weight: 700;
-    color: #2d3748;
+    color: #f7fafc;
     margin: 0;
 }
 
 .task-counter {
     font-size: 14px;
-    color: #718096;
+    color: #cbd5e0;
     font-weight: 500;
 }
 
@@ -72,10 +73,10 @@ body {
 .input-container {
     display: flex;
     gap: 8px;
-    background: #f7fafc;
+    background: #4a5568;
     padding: 8px;
     border-radius: 16px;
-    border: 2px solid #e2e8f0;
+    border: 2px solid #718096;
     transition: all 0.3s ease;
 }
 
@@ -90,8 +91,13 @@ body {
     border: none;
     background: transparent;
     font-size: 16px;
-    color: #2d3748;
+    color: white;
     outline: none;
+}
+
+.task-input:focus {
+    outline: none;
+    border: none;
 }
 
 .task-input::placeholder {
@@ -159,9 +165,10 @@ body {
     justify-content: space-between;
     padding: 16px 20px;
     margin-bottom: 8px;
-    background: white;
+    background: #2d3748;
+    color: #f7fafc;
     border-radius: 16px;
-    border: 2px solid #f0f0f0;
+    border: 2px solid #4a5568;
     transition: all 0.3s ease;
     cursor: pointer;
 }
@@ -173,8 +180,8 @@ body {
 }
 
 .task-item.completed {
-    background: #f0fff4;
-    border-color: #9ae6b4;
+    background: #22543d;
+    border-color: #38a169;
     opacity: 0.8;
 }
 
@@ -336,54 +343,8 @@ body {
 }
 
 /* Focus styles for accessibility */
-.task-input:focus,
 .add-button:focus,
 .action-btn:focus {
     outline: 2px solid #667eea;
     outline-offset: 2px;
-}
-
-/* Dark mode support */
-@media (prefers-color-scheme: dark) {
-    .todo-container {
-        background: rgba(45, 55, 72, 0.95);
-        color: white;
-    }
-
-    .header-title {
-        color: #f7fafc;
-    }
-
-    .task-counter {
-        color: #cbd5e0;
-    }
-
-    .input-container {
-        background: #4a5568;
-        border-color: #718096;
-    }
-
-    .task-input {
-        color: #f7fafc;
-    }
-
-    .task-input:focus {
-        outline: none;
-        border: none;
-    }
-
-    .task-input::placeholder {
-        color: #a0aec0;
-    }
-
-    .task-item {
-        background: #2d3748;
-        border-color: #4a5568;
-        color: #f7fafc;
-    }
-
-    .task-item.completed {
-        background: #22543d;
-        border-color: #38a169;
-    }
 }
